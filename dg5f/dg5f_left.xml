@@ -44,6 +44,7 @@
 
   <worldbody>
     <body name="palm">
+      <inertial pos="-0.0054157 -0.000743114 0.0822992" mass="0.9607" fullinertia="0.00251489 0.00242624 0.000928725 -1.40473e-05 0.000150421 6.42902e-05"/>
       <geom type="mesh" mesh="link_mount"/>
       <geom pos="0 0 0.004" type="mesh" mesh="link_base"/>
       <geom pos="0 0 0.0738" quat="1 0 0 0" type="mesh" mesh="link_palm"/>
@@ -160,8 +161,11 @@
     <exclude body1="palm" body2="link_1_1"/>
     <exclude body1="palm" body2="link_1_2"/>
     <exclude body1="palm" body2="link_2_1"/>
+    <exclude body1="palm" body2="link_2_2"/>
     <exclude body1="palm" body2="link_3_1"/>
+    <exclude body1="palm" body2="link_3_2"/>
     <exclude body1="palm" body2="link_4_1"/>
+    <exclude body1="palm" body2="link_4_2"/>
     <exclude body1="palm" body2="link_5_1"/>
   </contact>
 </mujoco>

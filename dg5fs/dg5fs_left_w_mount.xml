@@ -42,6 +42,7 @@
 
   <worldbody>
     <body name="palm">
+      <inertial pos="0.00086544 -0.00271448 0.0530099" mass="0.631574" fullinertia="0.000824908 0.000688889 0.000330782 -3.97673e-06 -1.96344e-05 5.71498e-05"/>
       <geom type="mesh" mesh="link_mount"/>
       <geom pos="0 0 0.015" type="mesh" mesh="link_base"/>
     </body>

@@ -43,6 +43,7 @@
 
   <worldbody>
     <body name="palm">
+      <inertial pos="-0.00541762 0.000742547 0.082298" mass="0.9607" fullinertia="0.0025149 0.00242628 0.000928808 1.39408e-05 0.00015043 -6.43052e-05"/>
       <geom type="mesh" mesh="link_mount"/>
       <geom pos="0 0 0.004" type="mesh" mesh="link_base"/>
       <geom pos="0 0 0.0738" quat="1 0 0 0" type="mesh" mesh="link_palm"/>
@@ -159,7 +160,9 @@
     <exclude body1="palm" body2="link_1_1"/>
     <exclude body1="palm" body2="link_1_2"/>
     <exclude body1="palm" body2="link_2_1"/>
+    <exclude body1="palm" body2="link_2_2"/>
     <exclude body1="palm" body2="link_3_1"/>
+    <exclude body1="palm" body2="link_3_2"/>
     <exclude body1="palm" body2="link_4_1"/>
     <exclude body1="palm" body2="link_4_2"/>
     <exclude body1="palm" body2="link_5_1"/>
