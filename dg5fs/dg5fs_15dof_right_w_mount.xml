@@ -36,8 +36,11 @@
   </asset>
 
   <worldbody>
-    <geom type="mesh" mesh="link_mount"/>
-    <geom pos="0 0 0.015" type="mesh" mesh="link_base"/>
+    <body name="palm">
+      <inertial pos="0.000864718 0.00271296 0.0530103" mass="0.631568" fullinertia="0.000824908 0.00068889 0.000330775 3.93927e-06 -1.96289e-05 -5.71768e-05"/>
+      <geom type="mesh" mesh="link_mount"/>
+      <geom pos="0 0 0.015" type="mesh" mesh="link_base"/>
+    </body>
     <body name="link_1_1" pos="0.0017 0.018 0.0448" quat="0.499998 0.5 0.500002 0.5">
       <inertial pos="2.03296e-09 -0.00601222 0.00795349" quat="0.979032 -0.203705 0 0" mass="0.0198064" diaginertia="3.17093e-06 2.68441e-06 1.18745e-06"/>
       <joint name="joint_1_1" pos="0 0 0" axis="0 0 1" range="-1.5708 1.5708" actuatorfrcrange="-0.65 0.65"/>
@@ -119,4 +122,14 @@
       </body>
     </body>
   </worldbody>
+
+  <!-- The convex hull of the palm covers the finger bases -->
+  <contact>
+    <exclude body1="palm" body2="link_1_1"/>
+    <exclude body1="palm" body2="link_1_2"/>
+    <exclude body1="palm" body2="link_2_1"/>
+    <exclude body1="palm" body2="link_3_1"/>
+    <exclude body1="palm" body2="link_4_1"/>
+    <exclude body1="palm" body2="link_5_1"/>
+  </contact>
 </mujoco>
