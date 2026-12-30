@@ -45,7 +45,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_base" type="fixed">
+  <joint name="joint_base" type="fixed">
       <parent link="link_mount"/>
       <child link="link_base"/>
       <origin rpy="0 0 0" xyz="0 0 0.0045"/>
@@ -68,7 +68,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_palm" type="fixed">
+  <joint name="joint_palm" type="fixed">
       <parent link="link_base"/>
       <child link="link_palm"/>
       <origin rpy="0 0 0" xyz="0 0 0.022"/>
@@ -91,7 +91,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_1_1" type="revolute">
+  <joint name="joint_1_1" type="revolute">
     <origin xyz="-0.0162 -0.019 0.0128" rpy="0.0 0.0 0.0" />
     <parent link="link_palm" />
     <child link="link_1_1" />
@@ -116,7 +116,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_1_2" type="revolute">
+  <joint name="joint_1_2" type="revolute">
     <origin xyz="0.04195 0.0 0.0" rpy="0.0 0.0 0.0" />
     <parent link="link_1_1" />
     <child link="link_1_2" />
@@ -141,7 +141,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_1_3" type="revolute">
+  <joint name="joint_1_3" type="revolute">
     <origin xyz="0.0 -0.031 0.0" rpy="0.0 0.0 0.0" />
     <parent link="link_1_2" />
     <child link="link_1_3" />
@@ -166,7 +166,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_1_4" type="revolute">
+  <joint name="joint_1_4" type="revolute">
     <origin xyz="0.0 -0.0388 0.0" rpy="0.0 0.0 0.0" />
     <parent link="link_1_3" />
     <child link="link_1_4" />
@@ -191,7 +191,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_1_tip" type="fixed">
+  <joint name="joint_1_tip" type="fixed">
       <origin xyz="0.0 -0.0363 0.0" rpy="0.0 0.0 0.0" />
       <parent link="link_1_4" />
       <child link="link_1_tip" />
@@ -214,7 +214,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_2_1" type="revolute">
+  <joint name="joint_2_1" type="revolute">
     <origin xyz="-0.0071 -0.027 0.0661" rpy="0.0 0.0 0.0" />
     <parent link="link_palm" />
     <child link="link_2_1" />
@@ -239,7 +239,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_2_2" type="revolute">
+  <joint name="joint_2_2" type="revolute">
     <origin xyz="0.01765 0.0 0.0265" rpy="0.0 0.0 0.0" />
     <parent link="link_2_1" />
     <child link="link_2_2" />
@@ -264,7 +264,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_2_3" type="revolute">
+  <joint name="joint_2_3" type="revolute">
     <origin xyz="0.0 0.0 0.0388" rpy="0.0 0.0 0.0" />
     <parent link="link_2_2" />
     <child link="link_2_3" />
@@ -289,7 +289,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_2_4" type="revolute">
+  <joint name="joint_2_4" type="revolute">
     <origin xyz="0.0 0.0 0.0388" rpy="0.0 0.0 0.0" />
     <parent link="link_2_3" />
     <child link="link_2_4" />
@@ -314,7 +314,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_2_tip" type="fixed">
+  <joint name="joint_2_tip" type="fixed">
     <origin xyz="0.0 0.0 0.0255" rpy="0.0 0.0 0.0" />
     <parent link="link_2_4" />
     <child link="link_2_tip" />
@@ -337,7 +337,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_3_1" type="revolute">
+  <joint name="joint_3_1" type="revolute">
     <origin xyz="-0.0071 -0.0025 0.0701" rpy="0.0 0.0 0.0" />
     <parent link="link_palm" />
     <child link="link_3_1" />
@@ -362,7 +362,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_3_2" type="revolute">
+  <joint name="joint_3_2" type="revolute">
     <origin xyz="0.01765 0.0 0.0265" rpy="0.0 0.0 0.0" />
     <parent link="link_3_1" />
     <child link="link_3_2" />
@@ -387,7 +387,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_3_3" type="revolute">
+  <joint name="joint_3_3" type="revolute">
     <origin xyz="0.0 0.0 0.0388" rpy="0.0 0.0 0.0" />
     <parent link="link_3_2" />
     <child link="link_3_3" />
@@ -412,7 +412,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_3_4" type="revolute">
+  <joint name="joint_3_4" type="revolute">
     <origin xyz="0.0 0.0 0.0388" rpy="0.0 0.0 0.0" />
     <parent link="link_3_3" />
     <child link="link_3_4" />
@@ -437,7 +437,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_3_tip" type="fixed">
+  <joint name="joint_3_tip" type="fixed">
     <origin xyz="0.0 0.0 0.0255" rpy="0.0 0.0 0.0" />
     <parent link="link_3_4" />
     <child link="link_3_tip" />
@@ -460,7 +460,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_4_1" type="revolute">
+  <joint name="joint_4_1" type="revolute">
     <origin xyz="-0.0071 0.022 0.0621" rpy="0.0 0.0 0.0" />
     <parent link="link_palm" />
     <child link="link_4_1" />
@@ -485,7 +485,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_4_2" type="revolute">
+  <joint name="joint_4_2" type="revolute">
     <origin xyz="0.01765 0.0 0.0265" rpy="0.0 0.0 0.0" />
     <parent link="link_4_1" />
     <child link="link_4_2" />
@@ -510,7 +510,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_4_3" type="revolute">
+  <joint name="joint_4_3" type="revolute">
     <origin xyz="0.0 0.0 0.0388" rpy="0.0 0.0 0.0" />
     <parent link="link_4_2" />
     <child link="link_4_3" />
@@ -535,7 +535,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_4_4" type="revolute">
+  <joint name="joint_4_4" type="revolute">
     <origin xyz="0.0 0.0 0.0388" rpy="0.0 0.0 0.0" />
     <parent link="link_4_3" />
     <child link="link_4_4" />
@@ -560,7 +560,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_4_tip" type="fixed">
+  <joint name="joint_4_tip" type="fixed">
     <origin xyz="0.0 0.0 0.0255" rpy="0.0 0.0 0.0" />
     <parent link="link_4_4" />
     <child link="link_4_tip" />
@@ -583,7 +583,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_5_1" type="revolute">
+  <joint name="joint_5_1" type="revolute">
     <origin xyz="0.0103 0.0195 0.0182" rpy="0.0 0.0 0.0" />
     <parent link="link_palm" />
     <child link="link_5_1" />
@@ -608,7 +608,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_5_2" type="revolute">
+  <joint name="joint_5_2" type="revolute">
     <origin xyz="0.0 0.028 0.0381" rpy="0.0 0.0 0.0" />
     <parent link="link_5_1" />
     <child link="link_5_2" />
@@ -633,7 +633,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_5_3" type="revolute">
+  <joint name="joint_5_3" type="revolute">
     <origin xyz="0.0 0.0 0.031" rpy="0.0 0.0 0.0" />
     <parent link="link_5_2" />
     <child link="link_5_3" />
@@ -658,7 +658,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_5_4" type="revolute">
+  <joint name="joint_5_4" type="revolute">
     <origin xyz="0.0 0.0 0.0388" rpy="0.0 0.0 0.0" />
     <parent link="link_5_3" />
     <child link="link_5_4" />
@@ -683,7 +683,7 @@
           </geometry>
       </collision>
   </link>
-  <joint name="joing_5_tip" type="fixed">
+  <joint name="joint_5_tip" type="fixed">
     <origin xyz="0.0 0.0 0.0363" rpy="0.0 0.0 0.0" />
     <parent link="link_5_4" />
     <child link="link_5_tip" />

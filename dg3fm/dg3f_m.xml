@@ -25,8 +25,10 @@
   </asset>
 
   <worldbody>
-    <geom type="mesh" mesh="l_dg_mount_c"/>
-    <geom pos="0 0 0.004" quat="1 0 0 0" type="mesh" mesh="l_dg_base_c"/>
+    <body name="palm">
+      <geom type="mesh" mesh="l_dg_mount_c"/>
+      <geom pos="0 0 0.004" quat="1 0 0 0" type="mesh" mesh="l_dg_base_c"/>
+    </body>
     <body name="l_dg_1_1" pos="0.026558 0 0.0752">
       <inertial pos="0.0039774 -8.829e-09 0.020057" quat="0.699474 -0.103614 -0.103614 0.699474" mass="0.0493" diaginertia="1.5031e-05 1.41285e-05 3.64014e-06"/>
       <joint name="j_dg_1_1" pos="0 0 0" axis="0 0 1" range="-1.5708 1.5708" actuatorfrcrange="-2.0 2.0"/>
@@ -91,4 +93,14 @@
       </body>
     </body>
   </worldbody>
+
+  <!-- The convex hull of the palm covers the finger bases -->
+  <contact>
+    <exclude body1="palm" body2="l_dg_1_1"/>
+    <exclude body1="palm" body2="l_dg_1_2"/>
+    <exclude body1="palm" body2="l_dg_2_1"/>
+    <exclude body1="palm" body2="l_dg_2_2"/>
+    <exclude body1="palm" body2="l_dg_3_1"/>
+    <exclude body1="palm" body2="l_dg_3_2"/>
+  </contact>
 </mujoco>
